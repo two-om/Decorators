@@ -1,0 +1,42 @@
+2026-02-18 21:25:54.030550 | get_page | args=["'https://habr.com/ru/articles/'"] | kwargs={} | result=<string length=377682>
+2026-02-18 21:25:56.460283 | parse_articles | args=['<string length=377682>'] | kwargs={} | result=<list length=20>
+2026-02-18 21:25:56.502769 | get_page | args=["'https://habr.com/ru/articles/1001150/'"] | kwargs={} | result=<string length=247717>
+2026-02-18 21:25:56.502671 | check_article | args=['<Tag article>'] | kwargs={} | result='5 минут назад – Перезапрос упавшей статики – https://habr.com/ru/articles/1001150/'
+2026-02-18 21:25:58.759249 | get_page | args=["'https://habr.com/ru/articles/1001140/'"] | kwargs={} | result=<string length=249824>
+2026-02-18 21:25:58.759141 | check_article | args=['<Tag article>'] | kwargs={} | result='27 минут назад – Научись говорить ртом – https://habr.com/ru/articles/1001140/'
+2026-02-18 21:26:00.198673 | get_page | args=["'https://habr.com/ru/articles/1001138/'"] | kwargs={} | result=<string length=254497>
+2026-02-18 21:26:00.198566 | check_article | args=['<Tag article>'] | kwargs={} | result=None
+2026-02-18 21:26:02.253710 | get_page | args=["'https://habr.com/ru/articles/1001136/'"] | kwargs={} | result=<string length=280749>
+2026-02-18 21:26:02.253587 | check_article | args=['<Tag article>'] | kwargs={} | result=None
+2026-02-18 21:26:04.486587 | get_page | args=["'https://habr.com/ru/articles/1001124/'"] | kwargs={} | result=<string length=231235>
+2026-02-18 21:26:04.486469 | check_article | args=['<Tag article>'] | kwargs={} | result=None
+2026-02-18 21:26:05.671606 | get_page | args=["'https://habr.com/ru/companies/1yes/articles/1001112/'"] | kwargs={} | result=<string length=245545>
+2026-02-18 21:26:05.671512 | check_article | args=['<Tag article>'] | kwargs={} | result=None
+2026-02-18 21:26:07.091747 | get_page | args=["'https://habr.com/ru/articles/1001110/'"] | kwargs={} | result=<string length=243805>
+2026-02-18 21:26:07.091651 | check_article | args=['<Tag article>'] | kwargs={} | result=None
+2026-02-18 21:26:09.181953 | get_page | args=["'https://habr.com/ru/articles/1001104/'"] | kwargs={} | result=<string length=237454>
+2026-02-18 21:26:09.181843 | check_article | args=['<Tag article>'] | kwargs={} | result=None
+2026-02-18 21:26:10.613800 | get_page | args=["'https://habr.com/ru/companies/bothub/articles/1000272/'"] | kwargs={} | result=<string length=272118>
+2026-02-18 21:26:10.613701 | check_article | args=['<Tag article>'] | kwargs={} | result=None
+2026-02-18 21:26:12.331554 | get_page | args=["'https://habr.com/ru/articles/1001098/'"] | kwargs={} | result=<string length=250014>
+2026-02-18 21:26:12.331454 | check_article | args=['<Tag article>'] | kwargs={} | result=None
+2026-02-18 21:26:15.540139 | get_page | args=["'https://habr.com/ru/companies/gptunnel/articles/996188/'"] | kwargs={} | result=<string length=254892>
+2026-02-18 21:26:15.540043 | check_article | args=['<Tag article>'] | kwargs={} | result=None
+2026-02-18 21:26:17.068414 | get_page | args=["'https://habr.com/ru/articles/989956/'"] | kwargs={} | result=<string length=518226>
+2026-02-18 21:26:17.068317 | check_article | args=['<Tag article>'] | kwargs={} | result='2 часа назад – Радары и то, как от них прячутся. Часть 5 — современные радары – https://habr.com/ru/articles/989956/'
+2026-02-18 21:26:20.165330 | get_page | args=["'https://habr.com/ru/companies/otus/articles/1001078/'"] | kwargs={} | result=<string length=275306>
+2026-02-18 21:26:20.165242 | check_article | args=['<Tag article>'] | kwargs={} | result='2 часа назад – Архитектура Laravel для продакшена: Traefik + FrankenPHP – https://habr.com/ru/companies/otus/articles/1001078/'
+2026-02-18 21:26:21.887331 | get_page | args=["'https://habr.com/ru/articles/1001080/'"] | kwargs={} | result=<string length=283419>
+2026-02-18 21:26:21.887245 | check_article | args=['<Tag article>'] | kwargs={} | result='3 часа назад – Как я за 2,5 месяца написал строительный калькулятор на Flutter с ИИ-прорабом, 45+ калькуляторами и 8000 тестами – https://habr.com/ru/articles/1001080/'
+2026-02-18 21:26:23.399562 | get_page | args=["'https://habr.com/ru/companies/bcs_company/articles/1000528/'"] | kwargs={} | result=<string length=250981>
+2026-02-18 21:26:23.399465 | check_article | args=['<Tag article>'] | kwargs={} | result='3 часа назад – UX-прожарки: что жарим и с кем едим? Или как мы дополнительно исследуем интерфейсы – https://habr.com/ru/companies/bcs_company/articles/1000528/'
+2026-02-18 21:26:24.851070 | get_page | args=["'https://habr.com/ru/articles/1000620/'"] | kwargs={} | result=<string length=256421>
+2026-02-18 21:26:24.850972 | check_article | args=['<Tag article>'] | kwargs={} | result='3 часа назад – Очередной пет-проект для проектирования интерфейсов – https://habr.com/ru/articles/1000620/'
+2026-02-18 21:26:26.335160 | get_page | args=["'https://habr.com/ru/articles/1000660/'"] | kwargs={} | result=<string length=510005>
+2026-02-18 21:26:26.335055 | check_article | args=['<Tag article>'] | kwargs={} | result=None
+2026-02-18 21:26:28.746959 | get_page | args=["'https://habr.com/ru/companies/ru_mts/articles/1000500/'"] | kwargs={} | result=<string length=291472>
+2026-02-18 21:26:28.746727 | check_article | args=['<Tag article>'] | kwargs={} | result=None
+2026-02-18 21:26:30.275812 | get_page | args=["'https://habr.com/ru/companies/spring_aio/articles/1001066/'"] | kwargs={} | result=<string length=319186>
+2026-02-18 21:26:30.275712 | check_article | args=['<Tag article>'] | kwargs={} | result=None
+2026-02-18 21:26:32.076990 | get_page | args=["'https://habr.com/ru/articles/1001060/'"] | kwargs={} | result=<string length=246010>
+2026-02-18 21:26:32.076899 | check_article | args=['<Tag article>'] | kwargs={} | result=None

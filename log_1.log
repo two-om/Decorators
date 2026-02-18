@@ -1,0 +1,4 @@
+2026-02-18 12:11:10.823467 | Function: hello_world | args: () | kwargs: {} | result: Hello World
+2026-02-18 12:11:10.823691 | Function: summator | args: (2, 2) | kwargs: {} | result: 4
+2026-02-18 12:11:10.823762 | Function: div | args: (6, 2) | kwargs: {} | result: 3.0
+2026-02-18 12:11:10.823950 | Function: summator | args: (4.3,) | kwargs: {'b': 2.2} | result: 6.5
